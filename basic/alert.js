@@ -1,0 +1,1 @@
+alert("hii✋✋");       //create one time pop_up
